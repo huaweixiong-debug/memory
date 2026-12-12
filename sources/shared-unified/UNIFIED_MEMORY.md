@@ -67,3 +67,4 @@
 - 根因：Nanmei Clash 配置 MATCH,南美 指向全部节点失效的「南美」组，未匹配域名全撞死节点。修复：备份后改 MATCH,节点选择 并热重载；顺带触发 GitHub 组健康检查切活节点。packyapi/google/chatgpt/github 经代理全部恢复 200，git 正常。
 
 - 2026-12-12（Codex 当前账号，用户明确指定）以后使用 OpenCode Go 时默认选用 DeepSeek V4.1 Flash（opencode-go/deepseek-v4.1-flash），取代此前的 MiMo 默认项。其他提供方和审核模型不变。
+- 2026-12-12（Codex 当前账号，用户最新明确指示）默认代码工作流改为 GPT-6.3 Astra + OpenCode Go DeepSeek V4.1 Flash（opencode-go/deepseek-v4.1-flash）直接协作。取消旧固定执行器流程、分级中审、强制审核包和返工次数约束。
